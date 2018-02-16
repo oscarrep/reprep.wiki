@@ -1,0 +1,1 @@
+![1](http://www.wallyd.info/wp-content/uploads/2016/02/critical-miss-chart-d20-natural-1.jpg)
